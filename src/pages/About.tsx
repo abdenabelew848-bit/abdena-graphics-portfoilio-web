@@ -1,0 +1,82 @@
+import { motion } from "framer-motion";
+import Layout from "@/components/Layout";
+import Section from "@/components/Section";
+import aboutImg from "@/assets/abdena-about.png";
+import aboutImg2 from "@/assets/abdena-about2.png";
+import { Code, Palette, Video, Target, BookOpen, Rocket } from "lucide-react";
+
+const About = () => {
+  return (
+    <Layout>
+      {/* Hero */}
+      <section className="relative py-20 overflow-hidden">
+        <div className="container-narrow px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <motion.div initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
+              <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">About Me</p>
+              <h1 className="text-4xl sm:text-5xl font-bold mb-6">
+                Hi, I'm <span className="text-gradient">Abdena Belew</span>
+              </h1>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                I'm a Computer Science student at Haramaya University and a passionate digital creator specializing in graphic design, video editing, and web development.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                I am dedicated to creating visually engaging designs, professional video content, and modern, responsive websites. My journey began with a strong curiosity for technology and creativity, which has grown into practical experience through continuous learning and personal projects.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Over time, I've developed solid skills in visual communication, storytelling through video, and building functional web interfaces. I am committed to continuous progress and aim to become a highly skilled and impactful digital professional.
+              </p>
+            </motion.div>
+
+            <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 0.2 }} className="flex justify-center">
+              <img src={aboutImg} alt="Abdena Belew" className="rounded-2xl max-w-sm w-full glow" />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills */}
+      <Section className="bg-card">
+        <div className="text-center mb-14">
+          <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Skills</p>
+          <h2 className="text-3xl sm:text-4xl font-bold">What I Bring to the Table</h2>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            { icon: Palette, title: "Graphic Design", desc: "Adobe suite, Canva, visual branding, social media design" },
+            { icon: Code, title: "Web Development", desc: "HTML, CSS, React, responsive design, modern frameworks" },
+            { icon: Video, title: "Video Editing", desc: "CapCut, motion graphics, transitions, storytelling" },
+            { icon: Target, title: "Visual Communication", desc: "Brand identity, typography, color theory, layout design" },
+            { icon: BookOpen, title: "Continuous Learning", desc: "Always expanding skills through courses and projects" },
+            { icon: Rocket, title: "Project Management", desc: "Delivering quality work on time with clear communication" },
+          ].map((skill, i) => (
+            <motion.div key={skill.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }} className="bg-background border border-border rounded-xl p-6">
+              <skill.icon className="text-primary mb-3" size={28} />
+              <h3 className="font-display font-semibold mb-2">{skill.title}</h3>
+              <p className="text-muted-foreground text-sm">{skill.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </Section>
+
+      {/* Vision */}
+      <Section>
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <img src={aboutImg2} alt="Abdena working" className="rounded-2xl w-full max-w-md mx-auto" />
+          <div>
+            <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">My Vision</p>
+            <h2 className="text-3xl font-bold mb-4">Building a Creative Future</h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Currently, I'm focused on improving my professional skills, expanding my portfolio, and working on real-world projects that reflect my growth and creativity.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              I believe great design has the power to transform businesses and connect people. Every project I take on is an opportunity to push creative boundaries and deliver work that makes a lasting impact.
+            </p>
+          </div>
+        </div>
+      </Section>
+    </Layout>
+  );
+};
+
+export default About;

@@ -3,7 +3,8 @@ import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import aboutImg from "@/assets/abdena-about.png";
 import aboutImg2 from "@/assets/abdena-about2.png";
-import { Palette, Target, BookOpen, Rocket, Brush, Layers } from "lucide-react";
+import certificateAsset from "@/assets/certificate-amen-creative.png.asset.json";
+import { Palette, Target, BookOpen, Rocket, Brush, Layers, Award } from "lucide-react";
 
 const About = () => {
   return (
@@ -74,6 +75,40 @@ const About = () => {
             </p>
           </div>
         </div>
+      </Section>
+
+      {/* Certifications */}
+      <Section className="bg-card">
+        <div className="text-center mb-12">
+          <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+            <Award size={16} /> Certifications
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-3">Recognized & Certified</h2>
+          <p className="text-muted-foreground max-w-xl mx-auto">
+            Certificate of Completion — Amen Creative Graphics Design Course, held at Haramaya University.
+          </p>
+        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="max-w-3xl mx-auto"
+        >
+          <div className="bg-background border border-border rounded-2xl p-3 sm:p-5 glow-sm">
+            <img
+              src={certificateAsset.url}
+              alt="Certificate of Completion — Amen Creative Graphics Design Course at Haramaya University"
+              className="w-full rounded-xl"
+            />
+          </div>
+          <div className="text-center mt-6">
+            <p className="font-display font-semibold">Amen Creative — Graphics Design Course (4th Round)</p>
+            <p className="text-sm text-muted-foreground mt-1">
+              Haramaya University · February 14 – April 05, 2026
+            </p>
+          </div>
+        </motion.div>
       </Section>
     </Layout>
   );

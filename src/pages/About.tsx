@@ -4,6 +4,7 @@ import Section from "@/components/Section";
 import aboutImg from "@/assets/abdena-about.png";
 import aboutImg2 from "@/assets/abdena-about2.png";
 import certificateAsset from "@/assets/certificate-amen-creative.png.asset.json";
+import graduationPhoto from "@/assets/portfolio-extra/graduation-photo.png.asset.json";
 import { Palette, Target, BookOpen, Rocket, Brush, Layers, Award } from "lucide-react";
 
 const About = () => {
@@ -35,6 +36,33 @@ const About = () => {
           </div>
         </div>
       </section>
+
+      {/* Graduation Photo */}
+      <Section className="bg-card">
+        <div className="text-center mb-12">
+          <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Journey</p>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-3">Graduation Moment</h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            A memorable moment from Haramaya University that reflects my academic and creative journey.
+          </p>
+        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="max-w-2xl mx-auto"
+        >
+          <div className="bg-background border border-border rounded-2xl p-3 sm:p-5 glow-sm">
+            <img
+              src={graduationPhoto.url}
+              alt="Abdena presenting at Haramaya University during a graduation-related event"
+              className="w-full rounded-xl"
+              loading="lazy"
+            />
+          </div>
+        </motion.div>
+      </Section>
 
       {/* Skills */}
       <Section className="bg-card">
@@ -115,3 +143,4 @@ const About = () => {
 };
 
 export default About;
+

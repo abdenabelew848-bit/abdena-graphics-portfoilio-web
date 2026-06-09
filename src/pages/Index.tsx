@@ -1,12 +1,10 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Palette, Globe, Video, Star, CheckCircle } from "lucide-react";
+import { ArrowRight, Palette, Star, CheckCircle } from "lucide-react";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import heroImg from "@/assets/abdena-hero.png";
 import serviceGraphic from "@/assets/service-graphic.jpg";
-import serviceWeb from "@/assets/service-web.jpg";
-import serviceVideo from "@/assets/service-video.jpg";
 
 const Home = () => {
   return (
@@ -22,24 +20,24 @@ const Home = () => {
               transition={{ duration: 0.7 }}
             >
               <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-4">
-                Digital Creator & Designer
+                Graphic Designer
               </p>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                Crafting Digital
+                Crafting Visual
                 <br />
-                <span className="text-gradient">Experiences</span>
+                <span className="text-gradient">Identities</span>
                 <br />
                 That Inspire
               </h1>
               <p className="text-muted-foreground text-lg leading-relaxed mb-8 max-w-lg">
-                I'm Abdena Belew — a graphic designer, web developer, and video editor creating impactful digital content that elevates brands and tells stories.
+                I'm Abdena Belew — a passionate graphic designer creating eye-catching posters, branding, social media designs, and thumbnails that captivate your audience.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/contact"
                   className="bg-primary text-primary-foreground px-7 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity flex items-center gap-2"
                 >
-                  Book a Project <ArrowRight size={18} />
+                  Book a Design <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/portfolio"
@@ -75,11 +73,12 @@ const Home = () => {
           <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">What I Do</p>
           <h2 className="text-3xl sm:text-4xl font-bold">My Services</h2>
         </div>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {[
-            { icon: Palette, title: "Graphic Design", desc: "Eye-catching posters, social media designs, branding, and thumbnails that captivate your audience.", img: serviceGraphic },
-            { icon: Globe, title: "Web Development", desc: "Modern, responsive websites — portfolios, business sites, and custom web solutions built to perform.", img: serviceWeb },
-            { icon: Video, title: "Video Editing", desc: "Professional video editing for YouTube, social media reels, and promotional content using CapCut.", img: serviceVideo },
+            { icon: Palette, title: "Posters & Flyers", desc: "Eye-catching promotional materials for events, businesses, and campaigns." },
+            { icon: Palette, title: "Social Media Designs", desc: "Engaging posts, covers, and stories tailored for all platforms." },
+            { icon: Palette, title: "Brand Identity", desc: "Logos, color palettes, and complete brand guidelines." },
+            { icon: Palette, title: "YouTube Thumbnails", desc: "Click-worthy thumbnails that boost your video views." },
           ].map((s, i) => (
             <motion.div
               key={s.title}
@@ -87,16 +86,11 @@ const Home = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.15 }}
-              className="group bg-card border border-border rounded-xl overflow-hidden hover:border-primary/50 transition-colors"
+              className="group bg-card border border-border rounded-xl overflow-hidden hover:border-primary/50 transition-colors p-6"
             >
-              <div className="h-44 overflow-hidden">
-                <img src={s.img} alt={s.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div className="p-6">
-                <s.icon className="text-primary mb-3" size={28} />
-                <h3 className="font-display text-lg font-semibold mb-2">{s.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
-              </div>
+              <s.icon className="text-primary mb-3" size={28} />
+              <h3 className="font-display text-lg font-semibold mb-2">{s.title}</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -107,16 +101,56 @@ const Home = () => {
         </div>
       </Section>
 
-      {/* Why Choose Me */}
+      {/* Showcase */}
       <Section className="bg-card">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Creative Work</p>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Designs That Speak</h2>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              Every design I create is built to communicate your message with clarity, style, and impact. From bold posters to refined brand identities, I bring creative visions to life.
+            </p>
+            <ul className="space-y-3 mb-8">
+              {["Custom designs tailored to your brand", "Fast turnaround with professional quality", "Unlimited revisions until you're satisfied"].map((item) => (
+                <li key={item} className="flex items-center gap-3 text-sm">
+                  <CheckCircle size={16} className="text-primary flex-shrink-0" />
+                  <span className="text-foreground">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              to="/portfolio"
+              className="bg-primary text-primary-foreground px-6 py-2.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity inline-flex items-center gap-2"
+            >
+              See My Work <ArrowRight size={16} />
+            </Link>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <img src={serviceGraphic} alt="Graphic Design Work" className="rounded-xl w-full glow-sm" />
+          </motion.div>
+        </div>
+      </Section>
+
+      {/* Why Choose Me */}
+      <Section>
         <div className="text-center mb-14">
           <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Why Me</p>
           <h2 className="text-3xl sm:text-4xl font-bold">Why Choose Abdena Graphics</h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {[
-            { title: "Quality First", desc: "Every project receives meticulous attention to detail and professional-grade output." },
-            { title: "Fast Delivery", desc: "Efficient workflows ensure your projects are completed on time, every time." },
+            { title: "Quality First", desc: "Every design receives meticulous attention to detail and professional-grade output." },
+            { title: "Fast Delivery", desc: "Efficient workflows ensure your designs are completed on time, every time." },
             { title: "Creative Vision", desc: "Unique, original designs that make your brand stand out from the crowd." },
             { title: "Client Focused", desc: "Your goals are my priority. I work closely with you to exceed expectations." },
           ].map((item, i) => (
@@ -145,8 +179,8 @@ const Home = () => {
         <div className="grid md:grid-cols-3 gap-6">
           {[
             { name: "Sarah M.", role: "Entrepreneur", text: "Abdena delivered an incredible logo and brand identity for my startup. His creativity and professionalism exceeded all my expectations." },
-            { name: "Daniel K.", role: "YouTuber", text: "The video editing quality is outstanding. My channel's engagement doubled after working with Abdena on my content." },
-            { name: "Hana T.", role: "Business Owner", text: "My new website looks amazing and works perfectly on all devices. Abdena truly understands modern web design." },
+            { name: "Daniel K.", role: "Content Creator", text: "The thumbnails Abdena designed completely transformed my channel. My click-through rate improved significantly!" },
+            { name: "Hana T.", role: "Business Owner", text: "The social media designs were stunning and perfectly matched our brand. Abdena truly understands visual communication." },
           ].map((t, i) => (
             <motion.div
               key={t.name}
@@ -174,9 +208,9 @@ const Home = () => {
       {/* CTA */}
       <Section className="bg-gradient-to-r from-primary/10 via-primary/5 to-background">
         <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready to Start Your Project?</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready to Elevate Your Brand?</h2>
           <p className="text-muted-foreground mb-8">
-            Let's collaborate and create something extraordinary. Get in touch today and let's bring your vision to life.
+            Let's collaborate and create stunning visuals that make your brand unforgettable. Get in touch today.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link

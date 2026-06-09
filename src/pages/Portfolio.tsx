@@ -4,18 +4,16 @@ import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import { ExternalLink } from "lucide-react";
 import serviceGraphic from "@/assets/service-graphic.jpg";
-import serviceWeb from "@/assets/service-web.jpg";
-import serviceVideo from "@/assets/service-video.jpg";
 
-const categories = ["All", "Graphic Design", "Web Development", "Video Editing"] as const;
+const categories = ["All", "Posters", "Social Media", "Brand Identity", "Thumbnails"] as const;
 
 const samplePortfolio = [
-  { title: "Brand Identity — TechCo", category: "Graphic Design", img: serviceGraphic },
-  { title: "Portfolio Website", category: "Web Development", img: serviceWeb },
-  { title: "Promo Video — Startup", category: "Video Editing", img: serviceVideo },
-  { title: "Social Media Campaign", category: "Graphic Design", img: serviceGraphic },
-  { title: "Business Landing Page", category: "Web Development", img: serviceWeb },
-  { title: "YouTube Intro Package", category: "Video Editing", img: serviceVideo },
+  { title: "Music Festival Poster", category: "Posters", img: serviceGraphic },
+  { title: "Startup Brand Identity", category: "Brand Identity", img: serviceGraphic },
+  { title: "Instagram Campaign Set", category: "Social Media", img: serviceGraphic },
+  { title: "YouTube Thumbnail Series", category: "Thumbnails", img: serviceGraphic },
+  { title: "Product Launch Flyer", category: "Posters", img: serviceGraphic },
+  { title: "Business Card Design", category: "Brand Identity", img: serviceGraphic },
 ];
 
 const Portfolio = () => {
@@ -29,7 +27,7 @@ const Portfolio = () => {
           <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Portfolio</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">My Work</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            A selection of projects showcasing my skills across design, development, and video editing.
+            A selection of graphic design projects showcasing posters, branding, social media, and thumbnails.
           </p>
         </div>
 

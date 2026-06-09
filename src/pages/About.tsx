@@ -3,7 +3,7 @@ import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import aboutImg from "@/assets/abdena-about.png";
 import aboutImg2 from "@/assets/abdena-about2.png";
-import { Code, Palette, Video, Target, BookOpen, Rocket } from "lucide-react";
+import { Palette, Target, BookOpen, Rocket, Brush, Layers } from "lucide-react";
 
 const About = () => {
   return (
@@ -18,13 +18,13 @@ const About = () => {
                 Hi, I'm <span className="text-gradient">Abdena Belew</span>
               </h1>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                I'm a Computer Science student at Haramaya University and a passionate digital creator specializing in graphic design, video editing, and web development.
+                I'm a Computer Science student at Haramaya University and a passionate graphic designer specializing in visual communication and brand identity.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                I am dedicated to creating visually engaging designs, professional video content, and modern, responsive websites. My journey began with a strong curiosity for technology and creativity, which has grown into practical experience through continuous learning and personal projects.
+                I am dedicated to creating visually engaging designs — from bold posters and social media content to complete brand identities and eye-catching thumbnails. My journey began with a strong curiosity for visual arts and technology, which has grown into practical experience through continuous learning and personal projects.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Over time, I've developed solid skills in visual communication, storytelling through video, and building functional web interfaces. I am committed to continuous progress and aim to become a highly skilled and impactful digital professional.
+                Over time, I've developed solid skills in visual communication, color theory, typography, and layout design. I am committed to continuous progress and aim to become a highly skilled and impactful graphic design professional.
               </p>
             </motion.div>
 
@@ -44,11 +44,11 @@ const About = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {[
             { icon: Palette, title: "Graphic Design", desc: "Adobe suite, Canva, visual branding, social media design" },
-            { icon: Code, title: "Web Development", desc: "HTML, CSS, React, responsive design, modern frameworks" },
-            { icon: Video, title: "Video Editing", desc: "CapCut, motion graphics, transitions, storytelling" },
+            { icon: Brush, title: "Illustration", desc: "Custom illustrations, vector art, and creative visual elements" },
+            { icon: Layers, title: "Brand Identity", desc: "Logo design, color systems, typography, brand guidelines" },
             { icon: Target, title: "Visual Communication", desc: "Brand identity, typography, color theory, layout design" },
             { icon: BookOpen, title: "Continuous Learning", desc: "Always expanding skills through courses and projects" },
-            { icon: Rocket, title: "Project Management", desc: "Delivering quality work on time with clear communication" },
+            { icon: Rocket, title: "Project Delivery", desc: "Delivering quality work on time with clear communication" },
           ].map((skill, i) => (
             <motion.div key={skill.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }} className="bg-background border border-border rounded-xl p-6">
               <skill.icon className="text-primary mb-3" size={28} />
@@ -67,7 +67,7 @@ const About = () => {
             <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">My Vision</p>
             <h2 className="text-3xl font-bold mb-4">Building a Creative Future</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Currently, I'm focused on improving my professional skills, expanding my portfolio, and working on real-world projects that reflect my growth and creativity.
+              Currently, I'm focused on improving my professional design skills, expanding my portfolio, and working on real-world projects that reflect my growth and creativity.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               I believe great design has the power to transform businesses and connect people. Every project I take on is an opportunity to push creative boundaries and deliver work that makes a lasting impact.

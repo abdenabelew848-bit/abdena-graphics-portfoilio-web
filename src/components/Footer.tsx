@@ -11,7 +11,7 @@ const Footer = () => {
               <span className="text-gradient">Abdena</span> Graphics
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-md">
-              Creative digital professional specializing in graphic design, web development, and video editing. Let's bring your vision to life.
+              Creative graphic designer specializing in posters, social media designs, brand identity, and thumbnails. Let's bring your vision to life.
             </p>
           </div>
 

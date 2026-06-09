@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Palette, Star, CheckCircle } from "lucide-react";
+import { ArrowRight, Palette, Star, CheckCircle, Sparkles, Layers } from "lucide-react";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import heroImg from "@/assets/abdena-hero.png";
@@ -67,38 +67,37 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Services Preview */}
+      {/* Service - Unified */}
       <Section>
         <div className="text-center mb-14">
           <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">What I Do</p>
-          <h2 className="text-3xl sm:text-4xl font-bold">My Services</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold">Graphic Design</h2>
+          <p className="text-muted-foreground max-w-xl mx-auto mt-4">
+            A complete creative service — bringing your full brand vision to life through impactful, professional graphic design.
+          </p>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
-            { icon: Palette, title: "Posters & Flyers", desc: "Eye-catching promotional materials for events, businesses, and campaigns." },
-            { icon: Palette, title: "Social Media Designs", desc: "Engaging posts, covers, and stories tailored for all platforms." },
-            { icon: Palette, title: "Brand Identity", desc: "Logos, color palettes, and complete brand guidelines." },
-            { icon: Palette, title: "YouTube Thumbnails", desc: "Click-worthy thumbnails that boost your video views." },
-          ].map((s, i) => (
-            <motion.div
-              key={s.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.15 }}
-              className="group bg-card border border-border rounded-xl overflow-hidden hover:border-primary/50 transition-colors p-6"
-            >
-              <s.icon className="text-primary mb-3" size={28} />
-              <h3 className="font-display text-lg font-semibold mb-2">{s.title}</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
-            </motion.div>
-          ))}
-        </div>
-        <div className="text-center mt-10">
-          <Link to="/services" className="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
-            Explore All Services <ArrowRight size={16} />
-          </Link>
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="bg-card border border-border rounded-2xl p-8 sm:p-12 max-w-3xl mx-auto"
+        >
+          <div className="flex justify-center mb-6">
+            <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center">
+              <Palette className="text-primary" size={32} />
+            </div>
+          </div>
+          <h3 className="font-display text-2xl font-semibold text-center mb-4">Full Brand Graphic Design</h3>
+          <p className="text-muted-foreground text-center leading-relaxed mb-6">
+            From concept to final delivery, I craft cohesive visual identities and creative assets that elevate your entire brand — designed with precision, style, and purpose.
+          </p>
+          <div className="text-center">
+            <Link to="/services" className="text-primary font-semibold text-sm hover:underline inline-flex items-center gap-1">
+              Learn More <ArrowRight size={16} />
+            </Link>
+          </div>
+        </motion.div>
       </Section>
 
       {/* Showcase */}

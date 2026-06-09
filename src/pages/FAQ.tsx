@@ -8,13 +8,13 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "How can I order a project?", a: "Simply head to the Contact page and fill out the form with details about your project. You can also reach me directly on Telegram @bi21619 or via email. I'll respond within 24 hours with a quote and timeline." },
-  { q: "How long does a project take?", a: "Project timelines vary based on complexity. A simple graphic design takes 1–3 days, a website project takes 1–2 weeks, and video editing typically takes 2–5 days. I'll provide an exact timeline before starting." },
-  { q: "What services do you offer?", a: "I offer three core services: Graphic Design (posters, branding, social media designs, thumbnails), Website Development (portfolio sites, business sites, landing pages), and Video Editing (YouTube videos, reels, promotional content)." },
+  { q: "How can I order a design project?", a: "Simply head to the Contact page and fill out the form with details about your design needs. You can also reach me directly on Telegram @bi21619 or via email. I'll respond within 24 hours with a quote and timeline." },
+  { q: "How long does a design project take?", a: "Project timelines vary based on complexity. A simple social media design takes 1–2 days, a brand identity package takes 3–7 days, and poster/flyer designs typically take 1–3 days. I'll provide an exact timeline before starting." },
+  { q: "What design services do you offer?", a: "I specialize in graphic design: Posters & Flyers, Social Media Designs (Instagram, Facebook, etc.), Brand Identity & Logos, YouTube Thumbnails, and Business Cards & Stationery." },
   { q: "How can I contact you?", a: "You can reach me through email at abdenabelew848@gmail.com, via phone at 0972803325, or on Telegram @bi21619. I'm also available through the contact form on this website." },
-  { q: "Do you offer revisions?", a: "Yes! I include 2–3 rounds of revisions with every project to make sure you're completely satisfied with the final result. Additional revisions can be arranged if needed." },
+  { q: "Do you offer revisions?", a: "Yes! I include 2–3 rounds of revisions with every design project to make sure you're completely satisfied with the final result. Additional revisions can be arranged if needed." },
   { q: "What are your payment methods?", a: "I accept various payment methods including bank transfer, mobile money, and other local payment options. Payment details will be shared after project confirmation." },
-  { q: "Can I see samples of your work?", a: "Absolutely! Visit the Portfolio page to see a selection of my recent projects across graphic design, web development, and video editing." },
+  { q: "Can I see samples of your work?", a: "Absolutely! Visit the Portfolio page to see a selection of my recent graphic design projects across posters, branding, social media, and thumbnails." },
 ];
 
 const FAQ = () => {

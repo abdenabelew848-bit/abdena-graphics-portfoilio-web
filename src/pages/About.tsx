@@ -3,7 +3,8 @@ import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import aboutImg from "@/assets/abdena-about.png";
 import aboutImg2 from "@/assets/abdena-about2.png";
-import { Palette, Target, BookOpen, Rocket, Brush, Layers } from "lucide-react";
+import certificateAsset from "@/assets/certificate-amen-creative.png.asset.json";
+import { Palette, Target, BookOpen, Rocket, Brush, Layers, Award } from "lucide-react";
 
 const About = () => {
   return (

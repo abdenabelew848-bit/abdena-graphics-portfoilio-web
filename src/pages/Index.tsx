@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Palette, Star, CheckCircle } from "lucide-react";
+import { ArrowRight, Palette, Star, CheckCircle, Sparkles, Layers } from "lucide-react";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import heroImg from "@/assets/abdena-hero.png";

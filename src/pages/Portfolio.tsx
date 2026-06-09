@@ -13,7 +13,17 @@ import cardFront from "@/assets/avp/card-front.png.asset.json";
 import cardBack from "@/assets/avp/card-back.png.asset.json";
 import tshirtMockup from "@/assets/avp/tshirt-mockup.jpg.asset.json";
 
-const project = {
+import footballSocialPost from "@/assets/portfolio-extra/football-social-post.png.asset.json";
+import fastFoodPost1 from "@/assets/portfolio-extra/fast-food-post-1.png.asset.json";
+import fastFoodPost2 from "@/assets/portfolio-extra/fast-food-post-2.png.asset.json";
+import abdenaLogoSocialId from "@/assets/portfolio-extra/abdena-logo-social-id.png.asset.json";
+import strawberryDrinkAd from "@/assets/portfolio-extra/strawberry-drink-ad.png.asset.json";
+import headsetAd from "@/assets/portfolio-extra/headset-ad.png.asset.json";
+import campusTripAd from "@/assets/portfolio-extra/campus-trip-ad.png.asset.json";
+import bakeryAd from "@/assets/portfolio-extra/bakery-ad.png.asset.json";
+import ashedyeHolidayAd from "@/assets/portfolio-extra/ashedye-holiday-ad.png.asset.json";
+
+const featuredProject = {
   client: "Africa Video Production",
   tagline: "Your Vision, Our Lens — full brand identity package",
   items: [
@@ -30,6 +40,18 @@ const project = {
   ],
 };
 
+const moreWorks = [
+  { title: "Telegram Football Club Post", category: "Social Media Post", img: footballSocialPost.url },
+  { title: "Fast Food Advertisement — Version 1", category: "TikTok / Social Media", img: fastFoodPost1.url },
+  { title: "Fast Food Advertisement — Version 2", category: "TikTok / Social Media", img: fastFoodPost2.url },
+  { title: "Abdena Graphics Logo", category: "Brand Identity", img: abdenaLogoSocialId.url },
+  { title: "Strawberry Drink Advertisement", category: "Social Media Poster", img: strawberryDrinkAd.url },
+  { title: "Headset Advertisement", category: "Social Media Poster", img: headsetAd.url },
+  { title: "Campus Trip Promotion", category: "Online Advertisement", img: campusTripAd.url },
+  { title: "Cake Bakery Advertisement", category: "Social Media Poster", img: bakeryAd.url },
+  { title: "Ashedye Holiday Advertisement", category: "Instagram / Facebook / Telegram / X", img: ashedyeHolidayAd.url },
+];
+
 const Portfolio = () => {
   return (
     <Layout>
@@ -37,8 +59,8 @@ const Portfolio = () => {
         <div className="text-center mb-14">
           <p className="text-primary font-semibold text-sm uppercase tracking-widest mb-3">Portfolio</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">My Work</h1>
-          <p className="text-muted-foreground max-w-lg mx-auto">
-            A complete brand package designed and delivered — every asset crafted with consistency and intent.
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Brand identity projects, advertising posters, and social media designs presented in the order you shared.
           </p>
         </div>
 
@@ -50,12 +72,52 @@ const Portfolio = () => {
           className="bg-card border border-border rounded-2xl p-6 sm:p-8 mb-10"
         >
           <p className="text-primary text-xs font-semibold uppercase tracking-wider mb-2">Featured Project</p>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold">{project.client}</h2>
-          <p className="text-muted-foreground mt-2">{project.tagline}</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold">{featuredProject.client}</h2>
+          <p className="text-muted-foreground mt-2">{featuredProject.tagline}</p>
+        </motion.div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+          {featuredProject.items.map((item, i) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.04 }}
+              className="group relative bg-card border border-border rounded-xl overflow-hidden"
+            >
+              <div className="aspect-square overflow-hidden bg-background">
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  loading="lazy"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-5 border-t border-border">
+                <p className="text-primary text-xs font-semibold uppercase tracking-wider mb-1">{item.category}</p>
+                <h3 className="font-display font-semibold text-sm">{item.title}</h3>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mb-10"
+        >
+          <p className="text-primary text-xs font-semibold uppercase tracking-wider mb-2">More Portfolio Works</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold">Social Media & Advertisement Designs</h2>
+          <p className="text-muted-foreground mt-2 max-w-2xl">
+            Starting from the second uploaded image, these are added in the same sequence you described.
+          </p>
         </motion.div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {project.items.map((item, i) => (
+          {moreWorks.map((item, i) => (
             <motion.div
               key={item.title}
               initial={{ opacity: 0, scale: 0.95 }}
@@ -85,3 +147,4 @@ const Portfolio = () => {
 };
 
 export default Portfolio;
+

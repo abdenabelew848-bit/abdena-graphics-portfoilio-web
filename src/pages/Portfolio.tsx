@@ -61,6 +61,16 @@ const moreWorks = [
   { title: "Campus Trip Promotion", category: "Online Advertisement", img: campusTripAd.url },
   { title: "Cake Bakery Advertisement", category: "Social Media Poster", img: bakeryAd.url },
   { title: "Ashedye Holiday Advertisement", category: "Instagram / Facebook / Telegram / X", img: ashedyeHolidayAd.url },
+  { title: "Adwa Victory Festival Post", category: "Social Media Poster", img: adwaFestival.url },
+  { title: "Ethiopian Classic Lada Taxi Poster", category: "Social Media Poster", img: ethiopianLadaTaxi.url },
+  { title: "Church Ceremony Post", category: "Social Media Poster", img: churchCeremony.url },
+  { title: "Green Legacy Campaign Post", category: "Social Media Poster", img: greenLegacy.url },
+  { title: "JUST Sport Advertisement", category: "Social Media Poster", img: justSport.url },
+  { title: "CEO Diploma CV Poster", category: "Remote Client Work", img: ceoCv.url },
+  { title: "Remote Order — Together Serving", category: "Remote Client Poster", img: remoteOrder.url },
+  { title: "Digital Marketing Ad — Edition 1", category: "Digital Marketing", img: digitalMarketing1.url },
+  { title: "Digital Marketing Ad — Edition 2", category: "Digital Marketing", img: digitalMarketing2.url },
+  { title: "Premium Classic Watch Advertisement", category: "Product Advertisement", img: watchAd.url },
 ];
 
 const Portfolio = () => {

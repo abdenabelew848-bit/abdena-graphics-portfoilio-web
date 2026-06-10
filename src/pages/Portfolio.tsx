@@ -34,6 +34,17 @@ import digitalMarketing1 from "@/assets/portfolio-batch3/digital-marketing-1.png
 import digitalMarketing2 from "@/assets/portfolio-batch3/digital-marketing-2.png.asset.json";
 import watchAd from "@/assets/portfolio-batch3/watch-ad.png.asset.json";
 
+import charisCedarine from "@/assets/portfolio-batch4/charis-cedarine-smp.png.asset.json";
+import daladalaSmart from "@/assets/portfolio-batch4/daladala-smart-smp.png.asset.json";
+import abdenaCv from "@/assets/portfolio-batch4/abdena-cv.png.asset.json";
+import mellaLogo from "@/assets/portfolio-batch4/mella-logo.png.asset.json";
+import mellaShoes from "@/assets/portfolio-batch4/mella-shoes-smp.png.asset.json";
+import mellaRedShoe from "@/assets/portfolio-batch4/mella-red-shoe-smp.png.asset.json";
+import xtLogo from "@/assets/portfolio-batch4/xt-logo.png.asset.json";
+import adamTurakiLogo from "@/assets/portfolio-batch4/adam-turaki-logo.png.asset.json";
+import ak47Logo from "@/assets/portfolio-batch4/ak47-logo.png.asset.json";
+import ayyanLogo from "@/assets/portfolio-batch4/ayyan-logo.png.asset.json";
+
 const featuredProject = {
   client: "Africa Video Production",
   tagline: "Your Vision, Our Lens — full brand identity package",
@@ -71,6 +82,16 @@ const moreWorks = [
   { title: "Digital Marketing Ad — Edition 1", category: "Digital Marketing", img: digitalMarketing1.url },
   { title: "Digital Marketing Ad — Edition 2", category: "Digital Marketing", img: digitalMarketing2.url },
   { title: "Premium Classic Watch Advertisement", category: "Product Advertisement", img: watchAd.url },
+  { title: "Charis Cedarine Protocol — Brand Social Set", category: "Remote Client / Social Media", img: charisCedarine.url },
+  { title: "DalaDala Smart — Transport App Ad", category: "Remote Client / Social Media", img: daladalaSmart.url },
+  { title: "Abdena Belew — Graphic Designer CV", category: "Personal CV Design", img: abdenaCv.url },
+  { title: "Mella Marketing — Brand Logo", category: "Shou Shop / Logo Design", img: mellaLogo.url },
+  { title: "Mella Market — Exclusive Shoes Promo", category: "Shou Shop / Social Media Poster", img: mellaShoes.url },
+  { title: "Mella Market — 50% Discount Promo", category: "Shou Shop / Social Media Poster", img: mellaRedShoe.url },
+  { title: "XT — Logo Design", category: "Brand Logo", img: xtLogo.url },
+  { title: "Adam Turaki — Logo Design", category: "Brand Logo", img: adamTurakiLogo.url },
+  { title: "AK 47 — Logo Design", category: "Brand Logo", img: ak47Logo.url },
+  { title: "AYYAN — Logo Design", category: "Brand Logo", img: ayyanLogo.url },
 ];
 
 const Portfolio = () => {

@@ -23,6 +23,17 @@ import campusTripAd from "@/assets/portfolio-extra/campus-trip-ad.png.asset.json
 import bakeryAd from "@/assets/portfolio-extra/bakery-ad.png.asset.json";
 import ashedyeHolidayAd from "@/assets/portfolio-extra/ashedye-holiday-ad.png.asset.json";
 
+import adwaFestival from "@/assets/portfolio-batch3/adwa-festival.png.asset.json";
+import ethiopianLadaTaxi from "@/assets/portfolio-batch3/ethiopian-lada-taxi.png.asset.json";
+import churchCeremony from "@/assets/portfolio-batch3/church-ceremony.png.asset.json";
+import greenLegacy from "@/assets/portfolio-batch3/green-legacy.png.asset.json";
+import justSport from "@/assets/portfolio-batch3/just-sport.png.asset.json";
+import ceoCv from "@/assets/portfolio-batch3/ceo-cv.png.asset.json";
+import remoteOrder from "@/assets/portfolio-batch3/remote-order.png.asset.json";
+import digitalMarketing1 from "@/assets/portfolio-batch3/digital-marketing-1.png.asset.json";
+import digitalMarketing2 from "@/assets/portfolio-batch3/digital-marketing-2.png.asset.json";
+import watchAd from "@/assets/portfolio-batch3/watch-ad.png.asset.json";
+
 const featuredProject = {
   client: "Africa Video Production",
   tagline: "Your Vision, Our Lens — full brand identity package",
@@ -50,6 +61,16 @@ const moreWorks = [
   { title: "Campus Trip Promotion", category: "Online Advertisement", img: campusTripAd.url },
   { title: "Cake Bakery Advertisement", category: "Social Media Poster", img: bakeryAd.url },
   { title: "Ashedye Holiday Advertisement", category: "Instagram / Facebook / Telegram / X", img: ashedyeHolidayAd.url },
+  { title: "Adwa Victory Festival Post", category: "Social Media Poster", img: adwaFestival.url },
+  { title: "Ethiopian Classic Lada Taxi Poster", category: "Social Media Poster", img: ethiopianLadaTaxi.url },
+  { title: "Church Ceremony Post", category: "Social Media Poster", img: churchCeremony.url },
+  { title: "Green Legacy Campaign Post", category: "Social Media Poster", img: greenLegacy.url },
+  { title: "JUST Sport Advertisement", category: "Social Media Poster", img: justSport.url },
+  { title: "CEO Diploma CV Poster", category: "Remote Client Work", img: ceoCv.url },
+  { title: "Remote Order — Together Serving", category: "Remote Client Poster", img: remoteOrder.url },
+  { title: "Digital Marketing Ad — Edition 1", category: "Digital Marketing", img: digitalMarketing1.url },
+  { title: "Digital Marketing Ad — Edition 2", category: "Digital Marketing", img: digitalMarketing2.url },
+  { title: "Premium Classic Watch Advertisement", category: "Product Advertisement", img: watchAd.url },
 ];
 
 const Portfolio = () => {

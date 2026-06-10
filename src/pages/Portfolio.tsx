@@ -34,6 +34,17 @@ import digitalMarketing1 from "@/assets/portfolio-batch3/digital-marketing-1.png
 import digitalMarketing2 from "@/assets/portfolio-batch3/digital-marketing-2.png.asset.json";
 import watchAd from "@/assets/portfolio-batch3/watch-ad.png.asset.json";
 
+import charisCedarine from "@/assets/portfolio-batch4/charis-cedarine-smp.png.asset.json";
+import daladalaSmart from "@/assets/portfolio-batch4/daladala-smart-smp.png.asset.json";
+import abdenaCv from "@/assets/portfolio-batch4/abdena-cv.png.asset.json";
+import mellaLogo from "@/assets/portfolio-batch4/mella-logo.png.asset.json";
+import mellaShoes from "@/assets/portfolio-batch4/mella-shoes-smp.png.asset.json";
+import mellaRedShoe from "@/assets/portfolio-batch4/mella-red-shoe-smp.png.asset.json";
+import xtLogo from "@/assets/portfolio-batch4/xt-logo.png.asset.json";
+import adamTurakiLogo from "@/assets/portfolio-batch4/adam-turaki-logo.png.asset.json";
+import ak47Logo from "@/assets/portfolio-batch4/ak47-logo.png.asset.json";
+import ayyanLogo from "@/assets/portfolio-batch4/ayyan-logo.png.asset.json";
+
 const featuredProject = {
   client: "Africa Video Production",
   tagline: "Your Vision, Our Lens — full brand identity package",

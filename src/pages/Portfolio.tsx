@@ -112,7 +112,7 @@ const moreWorks = [
   { title: "Graphshop — Trifold Brochure Template", category: "Print Template", img: graphshopTrifold.url },
   { title: "Ben Creative Agency — Stationary Template", category: "Stationary Template", img: benCreativeStationary.url },
   { title: "The Beatles — Cover Art", category: "Cover Art", img: beatlesCoverArt.url },
-  { title: "AYYAN — Logo Design", category: "Brand Logo", img: ayyanLogo.url },
+  
 ];
 
 const Portfolio = () => {

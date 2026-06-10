@@ -55,6 +55,17 @@ import graphshopTrifold from "@/assets/portfolio-batch5/graphshop-trifold-templa
 import benCreativeStationary from "@/assets/portfolio-batch5/ben-creative-stationary.png.asset.json";
 import beatlesCoverArt from "@/assets/portfolio-batch5/beatles-cover-art.png.asset.json";
 
+import abdenaCardBack from "@/assets/portfolio-batch6/abdena-card-back.png.asset.json";
+import abdenaCardFront from "@/assets/portfolio-batch6/abdena-card-front.png.asset.json";
+import thumbSocialAnxiety from "@/assets/portfolio-batch6/thumb-social-anxiety.png.asset.json";
+import thumbAdonayBerhane from "@/assets/portfolio-batch6/thumb-adonay-berhane.png.asset.json";
+import thumbWhatAreTheyHiding from "@/assets/portfolio-batch6/thumb-what-are-they-hiding.png.asset.json";
+import thumbTradeSmarter from "@/assets/portfolio-batch6/thumb-trade-smarter.png.asset.json";
+import thumbMoneyAi from "@/assets/portfolio-batch6/thumb-money-ai.png.asset.json";
+import thumbHeresNow from "@/assets/portfolio-batch6/thumb-heres-now.png.asset.json";
+import thumbEthiopiaMystery from "@/assets/portfolio-batch6/thumb-ethiopia-mystery.png.asset.json";
+import thumbTsihonSerawit from "@/assets/portfolio-batch6/thumb-tsihon-serawit.png.asset.json";
+
 
 const featuredProject = {
   client: "Africa Video Production",
@@ -112,7 +123,17 @@ const moreWorks = [
   { title: "Graphshop — Trifold Brochure Template", category: "Print Template", img: graphshopTrifold.url },
   { title: "Ben Creative Agency — Stationary Template", category: "Stationary Template", img: benCreativeStationary.url },
   { title: "The Beatles — Cover Art", category: "Cover Art", img: beatlesCoverArt.url },
-  
+
+  { title: "Abdena Graphics — Business Card (Back)", category: "Business Card", img: abdenaCardBack.url },
+  { title: "Abdena Graphics — Business Card (Front)", category: "Business Card", img: abdenaCardFront.url },
+  { title: "Social Anxiety — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbSocialAnxiety.url },
+  { title: "Adonay Berhane Interview — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbAdonayBerhane.url },
+  { title: "What Are They Hiding — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbWhatAreTheyHiding.url },
+  { title: "Trade Smarter, Not Harder — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbTradeSmarter.url },
+  { title: "3 Unexpected Ways to Make Money With AI — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbMoneyAi.url },
+  { title: "Here's Now — Sales Story YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbHeresNow.url },
+  { title: "Ethiopia Mystery — YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbEthiopiaMystery.url },
+  { title: "Tsihon Serawit — Gospel Music YouTube Thumbnail", category: "YouTube Thumbnail", img: thumbTsihonSerawit.url },
 ];
 
 const Portfolio = () => {

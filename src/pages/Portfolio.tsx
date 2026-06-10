@@ -82,6 +82,16 @@ const moreWorks = [
   { title: "Digital Marketing Ad — Edition 1", category: "Digital Marketing", img: digitalMarketing1.url },
   { title: "Digital Marketing Ad — Edition 2", category: "Digital Marketing", img: digitalMarketing2.url },
   { title: "Premium Classic Watch Advertisement", category: "Product Advertisement", img: watchAd.url },
+  { title: "Charis Cedarine Protocol — Brand Social Set", category: "Remote Client / Social Media", img: charisCedarine.url },
+  { title: "DalaDala Smart — Transport App Ad", category: "Remote Client / Social Media", img: daladalaSmart.url },
+  { title: "Abdena Belew — Graphic Designer CV", category: "Personal CV Design", img: abdenaCv.url },
+  { title: "Mella Marketing — Brand Logo", category: "Shou Shop / Logo Design", img: mellaLogo.url },
+  { title: "Mella Market — Exclusive Shoes Promo", category: "Shou Shop / Social Media Poster", img: mellaShoes.url },
+  { title: "Mella Market — 50% Discount Promo", category: "Shou Shop / Social Media Poster", img: mellaRedShoe.url },
+  { title: "XT — Logo Design", category: "Brand Logo", img: xtLogo.url },
+  { title: "Adam Turaki — Logo Design", category: "Brand Logo", img: adamTurakiLogo.url },
+  { title: "AK 47 — Logo Design", category: "Brand Logo", img: ak47Logo.url },
+  { title: "AYYAN — Logo Design", category: "Brand Logo", img: ayyanLogo.url },
 ];
 
 const Portfolio = () => {

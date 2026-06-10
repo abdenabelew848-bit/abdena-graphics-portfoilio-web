@@ -23,6 +23,17 @@ import campusTripAd from "@/assets/portfolio-extra/campus-trip-ad.png.asset.json
 import bakeryAd from "@/assets/portfolio-extra/bakery-ad.png.asset.json";
 import ashedyeHolidayAd from "@/assets/portfolio-extra/ashedye-holiday-ad.png.asset.json";
 
+import adwaFestival from "@/assets/portfolio-batch3/adwa-festival.png.asset.json";
+import ethiopianLadaTaxi from "@/assets/portfolio-batch3/ethiopian-lada-taxi.png.asset.json";
+import churchCeremony from "@/assets/portfolio-batch3/church-ceremony.png.asset.json";
+import greenLegacy from "@/assets/portfolio-batch3/green-legacy.png.asset.json";
+import justSport from "@/assets/portfolio-batch3/just-sport.png.asset.json";
+import ceoCv from "@/assets/portfolio-batch3/ceo-cv.png.asset.json";
+import remoteOrder from "@/assets/portfolio-batch3/remote-order.png.asset.json";
+import digitalMarketing1 from "@/assets/portfolio-batch3/digital-marketing-1.png.asset.json";
+import digitalMarketing2 from "@/assets/portfolio-batch3/digital-marketing-2.png.asset.json";
+import watchAd from "@/assets/portfolio-batch3/watch-ad.png.asset.json";
+
 const featuredProject = {
   client: "Africa Video Production",
   tagline: "Your Vision, Our Lens — full brand identity package",

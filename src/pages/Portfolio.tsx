@@ -20,7 +20,7 @@ import abdenaLogoSocialId from "@/assets/portfolio-extra/abdena-logo-social-id.p
 import strawberryDrinkAd from "@/assets/portfolio-extra/strawberry-drink-ad.png.asset.json";
 import headsetAd from "@/assets/portfolio-extra/headset-ad.png.asset.json";
 import campusTripAd from "@/assets/portfolio-extra/campus-trip-ad.png.asset.json";
-import bakeryAd from "@/assets/portfolio-extra/bakery-ad.png.asset.json";
+
 import ashedyeHolidayAd from "@/assets/portfolio-extra/ashedye-holiday-ad.png.asset.json";
 
 import adwaFestival from "@/assets/portfolio-batch3/adwa-festival.png.asset.json";
@@ -43,7 +43,18 @@ import mellaRedShoe from "@/assets/portfolio-batch4/mella-red-shoe-smp.png.asset
 import xtLogo from "@/assets/portfolio-batch4/xt-logo.png.asset.json";
 import adamTurakiLogo from "@/assets/portfolio-batch4/adam-turaki-logo.png.asset.json";
 import ak47Logo from "@/assets/portfolio-batch4/ak47-logo.png.asset.json";
-import ayyanLogo from "@/assets/portfolio-batch4/ayyan-logo.png.asset.json";
+
+import salemIbrahimLogo from "@/assets/portfolio-batch5/salem-ibrahim-logo.png.asset.json";
+import abdenaInnovatesLogo from "@/assets/portfolio-batch5/abdena-innovates-logo.png.asset.json";
+import abdenaInnovatesMockup from "@/assets/portfolio-batch5/abdena-innovates-mockup.png.asset.json";
+import clearLedgerMockup from "@/assets/portfolio-batch5/clear-ledger-mockup.png.asset.json";
+import zinaLogisticsMockup from "@/assets/portfolio-batch5/zina-logistics-mockup.png.asset.json";
+import mavoraDigitalMockup from "@/assets/portfolio-batch5/mavora-digital-mockup.png.asset.json";
+import tecronMockup from "@/assets/portfolio-batch5/tecron-mockup.png.asset.json";
+import graphshopTrifold from "@/assets/portfolio-batch5/graphshop-trifold-template.png.asset.json";
+import benCreativeStationary from "@/assets/portfolio-batch5/ben-creative-stationary.png.asset.json";
+import beatlesCoverArt from "@/assets/portfolio-batch5/beatles-cover-art.png.asset.json";
+
 
 const featuredProject = {
   client: "Africa Video Production",
@@ -70,7 +81,7 @@ const moreWorks = [
   { title: "Strawberry Drink Advertisement", category: "Social Media Poster", img: strawberryDrinkAd.url },
   { title: "Headset Advertisement", category: "Social Media Poster", img: headsetAd.url },
   { title: "Campus Trip Promotion", category: "Online Advertisement", img: campusTripAd.url },
-  { title: "Cake Bakery Advertisement", category: "Social Media Poster", img: bakeryAd.url },
+  
   { title: "Ashedye Holiday Advertisement", category: "Instagram / Facebook / Telegram / X", img: ashedyeHolidayAd.url },
   { title: "Adwa Victory Festival Post", category: "Social Media Poster", img: adwaFestival.url },
   { title: "Ethiopian Classic Lada Taxi Poster", category: "Social Media Poster", img: ethiopianLadaTaxi.url },
@@ -91,7 +102,17 @@ const moreWorks = [
   { title: "XT — Logo Design", category: "Brand Logo", img: xtLogo.url },
   { title: "Adam Turaki — Logo Design", category: "Brand Logo", img: adamTurakiLogo.url },
   { title: "AK 47 — Logo Design", category: "Brand Logo", img: ak47Logo.url },
-  { title: "AYYAN — Logo Design", category: "Brand Logo", img: ayyanLogo.url },
+  { title: "Salem Ibrahim Essa — Personal Logo", category: "Logo Design", img: salemIbrahimLogo.url },
+  { title: "Abdena Innovates — Brand Logo", category: "Personal Brand / Logo Design", img: abdenaInnovatesLogo.url },
+  { title: "Abdena Innovates — Logo Mockup", category: "Personal Brand / Mockup", img: abdenaInnovatesMockup.url },
+  { title: "Clear Ledger Accounting — Logo Mockup", category: "Brand Identity Mockup", img: clearLedgerMockup.url },
+  { title: "Zina Logistics Ltd. — Logo Mockup", category: "Brand Identity Mockup", img: zinaLogisticsMockup.url },
+  { title: "Mavora Digital — Brand Identity Mockup", category: "Brand Identity Mockup", img: mavoraDigitalMockup.url },
+  { title: "Tecron — Brand Identity Mockup", category: "Brand Identity Mockup", img: tecronMockup.url },
+  { title: "Graphshop — Trifold Brochure Template", category: "Print Template", img: graphshopTrifold.url },
+  { title: "Ben Creative Agency — Stationary Template", category: "Stationary Template", img: benCreativeStationary.url },
+  { title: "The Beatles — Cover Art", category: "Cover Art", img: beatlesCoverArt.url },
+  
 ];
 
 const Portfolio = () => {

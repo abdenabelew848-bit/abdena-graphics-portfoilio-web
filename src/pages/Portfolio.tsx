@@ -20,7 +20,7 @@ import abdenaLogoSocialId from "@/assets/portfolio-extra/abdena-logo-social-id.p
 import strawberryDrinkAd from "@/assets/portfolio-extra/strawberry-drink-ad.png.asset.json";
 import headsetAd from "@/assets/portfolio-extra/headset-ad.png.asset.json";
 import campusTripAd from "@/assets/portfolio-extra/campus-trip-ad.png.asset.json";
-import bakeryAd from "@/assets/portfolio-extra/bakery-ad.png.asset.json";
+
 import ashedyeHolidayAd from "@/assets/portfolio-extra/ashedye-holiday-ad.png.asset.json";
 
 import adwaFestival from "@/assets/portfolio-batch3/adwa-festival.png.asset.json";
@@ -43,7 +43,7 @@ import mellaRedShoe from "@/assets/portfolio-batch4/mella-red-shoe-smp.png.asset
 import xtLogo from "@/assets/portfolio-batch4/xt-logo.png.asset.json";
 import adamTurakiLogo from "@/assets/portfolio-batch4/adam-turaki-logo.png.asset.json";
 import ak47Logo from "@/assets/portfolio-batch4/ak47-logo.png.asset.json";
-import ayyanLogo from "@/assets/portfolio-batch4/ayyan-logo.png.asset.json";
+
 
 const featuredProject = {
   client: "Africa Video Production",

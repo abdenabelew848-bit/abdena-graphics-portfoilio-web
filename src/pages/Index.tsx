@@ -8,7 +8,7 @@ import profilePhoto from "@/assets/home/abdena-profile.png.asset.json";
 import gdVsAiThumb from "@/assets/home/gd-vs-ai-thumb.png.asset.json";
 
 import abdenaInnovatesLogo from "@/assets/portfolio-batch5/abdena-innovates-logo.png.asset.json";
-import mavoraDigitalMockup from "@/assets/portfolio-batch5/mavora-digital-mockup.png.asset.json";
+import mavoraDigitalMockup from "@/assets/home/mavora-digital-new.png.asset.json";
 
 import thumbSocialAnxiety from "@/assets/portfolio-batch6/thumb-social-anxiety.png.asset.json";
 import thumbAdonayBerhane from "@/assets/portfolio-batch6/thumb-adonay-berhane.png.asset.json";

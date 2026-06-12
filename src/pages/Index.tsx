@@ -63,7 +63,7 @@ const Home = () => {
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link to="/portfolio" className="bg-primary text-primary-foreground px-7 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
-                  View Portfolio <ArrowRight size={18} />
+                  View More Portfolio <ArrowRight size={18} />
                 </Link>
                 <Link to="/contact" className="border border-primary text-primary px-7 py-3 rounded-lg font-semibold hover:bg-primary/10 transition-colors">
                   Hire Me
@@ -103,8 +103,8 @@ const Home = () => {
               transition={{ delay: i * 0.1, duration: 0.5 }}
               className="bg-card border border-border rounded-xl overflow-hidden group"
             >
-              <div className="aspect-square overflow-hidden bg-background">
-                <img src={p.img} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+              <div className="aspect-square overflow-hidden bg-background flex items-center justify-center">
+                <img src={p.img} alt={p.title} className={`w-full h-full ${p.fit === "contain" ? "object-contain p-2" : "object-cover"} group-hover:scale-105 transition-transform duration-500`} loading="lazy" />
               </div>
               <div className="p-5">
                 <p className="text-primary text-xs font-semibold uppercase tracking-wider mb-1">{p.category}</p>

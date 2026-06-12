@@ -32,7 +32,8 @@ const Contact = () => {
             {[
               { icon: Mail, label: "Email", value: "abdenabelew848@gmail.com", href: "mailto:abdenabelew848@gmail.com" },
               { icon: Phone, label: "Phone", value: "0972803325", href: "tel:0972803325" },
-              { icon: Send, label: "Telegram", value: "@bi21619", href: "https://t.me/ABPixelstudio" },
+              { icon: Send, label: "Telegram (Studio)", value: "@ABPixelstudio", href: "https://t.me/ABPixelstudio" },
+              { icon: Send, label: "Telegram (Personal)", value: "@bi21619", href: "https://t.me/bi21619" },
               { icon: MapPin, label: "Location", value: "Ethiopia", href: undefined },
             ].map((item) => (
               <div key={item.label} className="flex items-start gap-4 bg-card border border-border rounded-xl p-5">

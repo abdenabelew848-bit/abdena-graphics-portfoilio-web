@@ -23,7 +23,7 @@ import abdenaCv from "@/assets/portfolio-batch4/abdena-cv.png.asset.json";
 
 const featured = [
   { title: "Abdena Innovates — Brand Logo", category: "Logo Design", img: abdenaInnovatesLogo.url, fit: "cover" as const },
-  { title: "Mavora Digital — Brand Identity Mockup", category: "Brand Identity", img: mavoraDigitalMockup.url, fit: "cover" as const },
+  { title: "ABDENA INNOVATES DIGITAL", category: "Brand Identity", img: mavoraDigitalMockup.url, fit: "contain" as const },
   { title: "Graphic Design vs AI — Thumbnail", category: "YouTube Thumbnail", img: gdVsAiThumb.url, fit: "contain" as const },
 ];
 

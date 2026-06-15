@@ -2,7 +2,8 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
-import { Mail, Phone, Send, MapPin } from "lucide-react";
+import PageNav from "@/components/PageNav";
+import { Mail, Phone, Send, MapPin, Music2, Linkedin, Github } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -34,6 +35,10 @@ const Contact = () => {
               { icon: Phone, label: "Phone", value: "0972803325", href: "tel:0972803325" },
               { icon: Send, label: "Telegram (Studio)", value: "@ABPixelstudio", href: "https://t.me/ABPixelstudio" },
               { icon: Send, label: "Telegram (Personal)", value: "@bi21619", href: "https://t.me/bi21619" },
+              { icon: Send, label: "Telegram (Innovexa)", value: "t.me/innovexateam", href: "https://t.me/innovexateam" },
+              { icon: Music2, label: "TikTok", value: "@abdena1216", href: "https://www.tiktok.com/@abdena1216" },
+              { icon: Linkedin, label: "LinkedIn", value: "abdena-belew", href: "https://www.linkedin.com/in/abdena-belew-00192a401" },
+              { icon: Github, label: "GitHub", value: "abdenabelew848-bit", href: "https://github.com/abdenabelew848-bit" },
               { icon: MapPin, label: "Location", value: "Ethiopia", href: undefined },
             ].map((item) => (
               <div key={item.label} className="flex items-start gap-4 bg-card border border-border rounded-xl p-5">

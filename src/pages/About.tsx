@@ -1,10 +1,12 @@
 import { motion } from "framer-motion";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
+import PageNav from "@/components/PageNav";
 import aboutImg from "@/assets/abdena-about.png";
 import certificateAsset from "@/assets/certificate-amen-creative.png.asset.json";
 import graduationPhoto from "@/assets/portfolio-extra/graduation-photo.png.asset.json";
-import { Award } from "lucide-react";
+import innovexaLogo from "@/assets/innovexa-logo.png.asset.json";
+import { Award, Send } from "lucide-react";
 
 const About = () => {
   return (

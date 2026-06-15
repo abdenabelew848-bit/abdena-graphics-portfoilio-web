@@ -71,6 +71,12 @@ const Home = () => {
                 <Link to="/services" className="border border-border text-foreground px-7 py-3 rounded-lg font-semibold hover:bg-secondary transition-colors">
                   Services
                 </Link>
+                <Link to="/about" className="border border-border text-foreground px-7 py-3 rounded-lg font-semibold hover:bg-secondary transition-colors">
+                  About
+                </Link>
+                <Link to="/contact" className="border border-border text-foreground px-7 py-3 rounded-lg font-semibold hover:bg-secondary transition-colors">
+                  Contact
+                </Link>
               </div>
             </motion.div>
 

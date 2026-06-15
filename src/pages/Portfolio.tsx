@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import Layout from "@/components/Layout";
 import Section from "@/components/Section";
+import PageNav from "@/components/PageNav";
 
 import logoVertical from "@/assets/avp/logo-vertical.png.asset.json";
 import flyer1 from "@/assets/avp/flyer-1.png.asset.json";
@@ -225,6 +226,7 @@ const Portfolio = () => {
             </motion.div>
           ))}
         </div>
+        <PageNav />
       </Section>
     </Layout>
   );

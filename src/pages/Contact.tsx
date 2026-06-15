@@ -117,6 +117,7 @@ const Contact = () => {
             </button>
           </motion.form>
         </div>
+        <PageNav />
       </Section>
     </Layout>
   );

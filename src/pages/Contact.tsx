@@ -32,14 +32,18 @@ const Contact = () => {
     setSubmitting(true);
     try {
       const subjectLine = form.subject.trim() ? `Subject: ${form.subject.trim()}\n\n` : "";
+      const phoneLine = form.phone.trim() ? `Phone: ${form.phone.trim()}\n` : "";
+      const telegramLine = form.telegram.trim() ? `Telegram: ${form.telegram.trim()}\n` : "";
+      const countryLine = form.country.trim() ? `Country: ${form.country.trim()}\n` : "";
+      const fullMessage = `${phoneLine}${telegramLine}${countryLine}${subjectLine}${message}`;
       const { data, error } = await supabase.functions.invoke("send-contact-telegram", {
-        body: { name, email, message: `${subjectLine}${message}` },
+        body: { name, email, message: fullMessage },
       });
       if (error || !data?.success) {
         throw new Error(data?.error || error?.message || "Failed to send");
       }
       toast({ title: "Message sent!", description: data.message });
-      setForm({ name: "", email: "", subject: "", message: "" });
+      setForm({ name: "", email: "", phone: "", telegram: "", country: "", subject: "", message: "" });
     } catch (err) {
       toast({
         title: "Could not send message",

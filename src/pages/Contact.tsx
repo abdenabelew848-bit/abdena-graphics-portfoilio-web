@@ -5,15 +5,50 @@ import Section from "@/components/Section";
 import PageNav from "@/components/PageNav";
 import { Mail, Phone, Send, MapPin, Music2, Linkedin, Github } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
+
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const Contact = () => {
   const { toast } = useToast();
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
+  const [submitting, setSubmitting] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast({ title: "Message sent!", description: "Thank you for reaching out. I'll get back to you soon." });
-    setForm({ name: "", email: "", subject: "", message: "" });
+    const name = form.name.trim();
+    const email = form.email.trim();
+    const message = form.message.trim();
+
+    if (!name || !email || !message) {
+      toast({ title: "Missing fields", description: "Name, email, and message are required.", variant: "destructive" });
+      return;
+    }
+    if (!emailRegex.test(email)) {
+      toast({ title: "Invalid email", description: "Please enter a valid email address.", variant: "destructive" });
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      const subjectLine = form.subject.trim() ? `Subject: ${form.subject.trim()}\n\n` : "";
+      const { data, error } = await supabase.functions.invoke("send-contact-telegram", {
+        body: { name, email, message: `${subjectLine}${message}` },
+      });
+      if (error || !data?.success) {
+        throw new Error(data?.error || error?.message || "Failed to send");
+      }
+      toast({ title: "Message sent!", description: data.message });
+      setForm({ name: "", email: "", subject: "", message: "" });
+    } catch (err) {
+      toast({
+        title: "Could not send message",
+        description: "Please try again in a moment.",
+        variant: "destructive",
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (

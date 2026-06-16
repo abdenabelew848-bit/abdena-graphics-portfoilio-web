@@ -11,7 +11,7 @@ const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const Contact = () => {
   const { toast } = useToast();
-  const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
+  const [form, setForm] = useState({ name: "", email: "", phone: "", telegram: "", country: "", subject: "", message: "" });
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -32,14 +32,18 @@ const Contact = () => {
     setSubmitting(true);
     try {
       const subjectLine = form.subject.trim() ? `Subject: ${form.subject.trim()}\n\n` : "";
+      const phoneLine = form.phone.trim() ? `Phone: ${form.phone.trim()}\n` : "";
+      const telegramLine = form.telegram.trim() ? `Telegram: ${form.telegram.trim()}\n` : "";
+      const countryLine = form.country.trim() ? `Country: ${form.country.trim()}\n` : "";
+      const fullMessage = `${phoneLine}${telegramLine}${countryLine}${subjectLine}${message}`;
       const { data, error } = await supabase.functions.invoke("send-contact-telegram", {
-        body: { name, email, message: `${subjectLine}${message}` },
+        body: { name, email, message: fullMessage },
       });
       if (error || !data?.success) {
         throw new Error(data?.error || error?.message || "Failed to send");
       }
       toast({ title: "Message sent!", description: data.message });
-      setForm({ name: "", email: "", subject: "", message: "" });
+      setForm({ name: "", email: "", phone: "", telegram: "", country: "", subject: "", message: "" });
     } catch (err) {
       toast({
         title: "Could not send message",
@@ -123,15 +127,49 @@ const Contact = () => {
                 />
               </div>
             </div>
-            <div>
-              <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Subject</label>
-              <input
-                required
-                value={form.subject}
-                onChange={(e) => setForm({ ...form, subject: e.target.value })}
-                className="w-full bg-background border border-border rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
-                placeholder="Project subject"
-              />
+            <div className="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Phone</label>
+                <input
+                  type="tel"
+                  value={form.phone}
+                  onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                  className="w-full bg-background border border-border rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                  placeholder="Your phone number"
+                />
+              </div>
+              <div>
+                <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Telegram</label>
+                <input
+                  type="text"
+                  value={form.telegram}
+                  onChange={(e) => setForm({ ...form, telegram: e.target.value })}
+                  className="w-full bg-background border border-border rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                  placeholder="@username"
+                />
+              </div>
+            </div>
+            <div className="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Country</label>
+                <input
+                  type="text"
+                  value={form.country}
+                  onChange={(e) => setForm({ ...form, country: e.target.value })}
+                  className="w-full bg-background border border-border rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                  placeholder="Your country"
+                />
+              </div>
+              <div>
+                <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Subject</label>
+                <input
+                  required
+                  value={form.subject}
+                  onChange={(e) => setForm({ ...form, subject: e.target.value })}
+                  className="w-full bg-background border border-border rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                  placeholder="Project subject"
+                />
+              </div>
             </div>
             <div>
               <label className="text-xs text-muted-foreground uppercase tracking-wider mb-1.5 block">Message</label>
